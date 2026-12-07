@@ -1,0 +1,28 @@
+SPACETIME LAB — SCIENTIFIC ENGINE v0.3.1
+
+WINDOWS QUICK START
+1. Install Python 3.10 or newer and make sure the Python launcher `py` works.
+2. Extract this ZIP to a normal writable folder (for example Desktop\Spacetime_Lab).
+3. Double-click run_windows.bat.
+   - The script creates .venv if needed.
+   - It installs requirements.txt.
+   - It starts the local FastAPI server.
+4. Open http://127.0.0.1:8000 in Chrome or Edge.
+5. Use RUN SCIENTIFIC SOLVE to run the Python model. The 3D scene loads Three.js from a CDN, so keep an internet connection enabled.
+
+RUN THE TESTS
+Open PowerShell in the project folder and run:
+  py -m venv .venv
+  .venv\Scripts\Activate.ps1
+  pip install -r requirements.txt
+  pip install -r requirements-dev.txt
+  pytest -q
+
+API DOCUMENTATION
+  http://127.0.0.1:8000/docs
+Health check:
+  http://127.0.0.1:8000/api/health
+
+SCIENTIFIC SCOPE
+Read SCIENTIFIC_STATUS.md and docs/SCIENTIFIC_SCOPE.md before quoting any outputs.
+The project is a static magnetostatic + periodic linear-elastic + linearized-GR research diagnostic. It does NOT solve a moving warp bubble, FTL propagation, or FTL communication. The support medium is an idealized periodic elastic continuum, not an actual coil/apparatus design.

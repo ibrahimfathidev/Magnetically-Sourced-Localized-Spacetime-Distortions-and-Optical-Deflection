@@ -1,0 +1,45 @@
+{
+  "configuration": {
+    "grid_n": 32,
+    "box_factor_sigma": 10.0,
+    "sigma_m": 0.25
+  },
+  "impact_parameter_samples": {
+    "0.0": {
+      "deflection_rad": 1.0568448023529215e-46,
+      "direction_y": -1.0339304280367072e-46,
+      "direction_z": -2.1888080372709074e-47
+    },
+    "0.1": {
+      "deflection_rad": 4.486259686889823e-30,
+      "direction_y": -4.486259686889823e-30,
+      "direction_z": -3.1725957433676277e-46
+    },
+    "-0.1": {
+      "deflection_rad": 4.486259686889823e-30,
+      "direction_y": 4.486259686889823e-30,
+      "direction_z": -1.3593364440936407e-45
+    },
+    "0.2": {
+      "deflection_rad": 4.221854519277838e-30,
+      "direction_y": -4.221854519277838e-30,
+      "direction_z": 8.267427941013997e-47
+    },
+    "-0.2": {
+      "deflection_rad": 4.221854519277838e-30,
+      "direction_y": 4.221854519277838e-30,
+      "direction_z": 4.895851367353921e-47
+    },
+    "0.5": {
+      "deflection_rad": 4.568849682381684e-30,
+      "direction_y": 4.568849682381684e-30,
+      "direction_z": 1.893506724322584e-45
+    },
+    "-0.5": {
+      "deflection_rad": 4.568849682381683e-30,
+      "direction_y": -4.568849682381683e-30,
+      "direction_z": 1.4661075722055927e-45
+    }
+  },
+  "interpretation": "The sign of the transverse y deflection reverses under b -> -b, while its magnitude is symmetric to numerical precision. The b=0 transverse response is approximately zero by symmetry."
+}

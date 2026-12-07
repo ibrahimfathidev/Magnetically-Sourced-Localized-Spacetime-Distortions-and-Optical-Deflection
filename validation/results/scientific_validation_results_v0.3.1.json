@@ -1,0 +1,357 @@
+{
+  "engine_version": "0.3.1",
+  "validation_scope": "Numerical/software validation of a static magnetostatic + periodic linear-elastic support + background-subtracted static linearized-GR diagnostic. No dynamic warp or FTL model is solved.",
+  "default_configuration": {
+    "peak_field_t": 1.0,
+    "sigma_m": 0.25,
+    "impact_ratio": 0.8,
+    "grid_size": 40,
+    "box_factor": 8.0,
+    "support_young_modulus_pa": 200000000000.0,
+    "support_poisson_ratio": 0.3,
+    "support_mass_density_kg_m3": 7800.0
+  },
+  "default_physical_results": {
+    "peak_magnetic_field_T": 1.0000343712172977,
+    "max_magnetic_energy_density_J_m3": 397914.7097288447,
+    "integrated_magnetic_energy_J": 94102.10790086606,
+    "analytic_infinite_domain_energy_J": 94102.13070460751,
+    "energy_integration_relative_difference": 2.4232970367702836e-07,
+    "mass_equivalent_kg": 1.0470271563066227e-12,
+    "mass_equivalent_magnetic_energy_kg": 1.0470271563066227e-12,
+    "max_current_density_A_m2": 10503994.575920824,
+    "max_lorentz_force_density_N_m3": 5976769.941000656,
+    "max_support_force_density_N_m3": 5972730.903880373,
+    "max_support_displacement_m": 3.0038696319541553e-07,
+    "max_support_strain": 2.250538113562159e-06,
+    "max_support_cauchy_stress_Pa": 929602.2016878733,
+    "max_support_strain_energy_density_J_m3": 1.4490785855512693,
+    "support_reference_rest_energy_density_J_m3": 7.010290394147177e+20,
+    "support_local_mass_density_min_kg_m3": 7799.991916427262,
+    "support_local_mass_density_mean_kg_m3": 7800.0,
+    "support_local_mass_density_max_kg_m3": 7800.02100266215,
+    "max_abs_metric_perturbation": 2.5512812540711926e-30,
+    "max_abs_h00": 2.55128125269355e-30,
+    "max_linearized_curvature_proxy_m2": 5.05896263885403e-28,
+    "max_div_B_T_per_m": 1.3100631690576847e-14,
+    "relative_div_B_error": 3.2750453553486433e-15,
+    "max_abs_EM_stress_energy_trace_J_m3": 1.7462298274040222e-10,
+    "em_wec_satisfied": true,
+    "em_nec_satisfied": true,
+    "em_dec_satisfied": true,
+    "total_source_wec_satisfied": true,
+    "total_source_nec_satisfied": true,
+    "total_source_dec_satisfied": true,
+    "total_source_sec_satisfied": true,
+    "beam_deflection_rad": 4.9854196869392315e-30,
+    "beam_deflection_arcsec": 1.0283166257869804e-24,
+    "beam_deflection_y_component": -4.9854196869392315e-30,
+    "beam_deflection_z_component": 4.9483323950231936e-45,
+    "beam_deflection_em_only_rad": 6.67071447324124e-39,
+    "beam_deflection_support_only_rad": 4.98541968096376e-30,
+    "beam_deflection_support_rest_density_contrast_only_rad": 4.9854196795927975e-30,
+    "support_rest_energy_density_contrast_peak_J_m3": 1887625137442847.5,
+    "support_rest_energy_contrast_to_peak_EM_energy_ratio": 4743793308.6946,
+    "small_strain_screen_limit": 0.001,
+    "small_strain_screen_pass": true
+  },
+  "default_diagnostics": {
+    "weak_field_approximation_validity": "max |h_munu| << 1 is required; inspect the reported value",
+    "periodic_boundary_condition": "periodic cube; zero Fourier mode removed; not an isolated asymptotically-flat boundary condition",
+    "support_model_scope": "homogeneous isotropic linear elasticity with small strain; periodic cell; no actual coil geometry, clamps, contact, thermal or finite-boundary model",
+    "support_equilibrium_residual_relative": 1.4318028597018946e-15,
+    "support_equilibrium_residual_N_m3": 8.5517731884058e-09,
+    "support_mean_force_relative": 4.361772497373796e-19,
+    "lorentz_force_vs_EM_stress_divergence_relative_error": 0.0007931503240187163,
+    "total_flat_background_source_conservation_relative": 1.7189554475644157e-15,
+    "metric_source_mean_removed_J_m3": [
+      [
+        7.010290394147178e+20,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        -9.076188689505216e-13,
+        -2.7278002079356155e-13,
+        3.626983144961271e-15
+      ],
+      [
+        0.0,
+        -2.7278002079356155e-13,
+        4.656612873077393e-13,
+        3.2436275887448575e-15
+      ],
+      [
+        0.0,
+        3.626983144961271e-15,
+        3.2436275887448575e-15,
+        11762.763487608252
+      ]
+    ],
+    "metric_source_T00_max_abs_contrast_J_m3": 1887625137356800.0,
+    "energy_conditions_scope_note": "The local-frame WEC/NEC/DEC/SEC flags are evaluated on the full EM + elastic-support source before periodic mean subtraction. The metric solver removes the spatial mean of every component. Therefore these flags do not certify the background-subtracted metric source as a standalone physical stress-energy tensor, and do not define a global GR background solution.",
+    "support_rest_energy_contrast_peak_J_m3": 1887625137442847.5,
+    "support_rest_energy_contrast_to_peak_EM_energy_ratio": 4743793308.6946,
+    "beam_deflection_em_only_rad": 6.67071447324124e-39,
+    "beam_deflection_support_only_rad": 4.98541968096376e-30,
+    "beam_deflection_support_rest_density_contrast_only_rad": 4.9854196795927975e-30,
+    "beam_deflection_decomposition_vector_residual_rad": 6.952430227028327e-40,
+    "small_strain_screen_limit": 0.001,
+    "small_strain_screen_pass": true,
+    "small_strain_screen_note": "The 1e-3 threshold is a conservative reporting screen for this linear-elastic toy model, not a universal material failure criterion.",
+    "source_conservation": "EM and elastic support spatial stresses are balanced in the static flat-background periodic model; this is not full covariant conservation in a solved curved spacetime",
+    "rest_energy_background": "the homogeneous reference rest-energy mode is removed by the periodic metric solver; first-order local density perturbations from elastic volume strain are retained",
+    "metric_status": "static linearized metric diagnostic sourced by EM plus the periodic linear-elastic support model; not a nonlinear or fully self-consistent Einstein-Maxwell-elasticity solution",
+    "ftl_status": "not modeled or demonstrated; the source and support are static",
+    "warp_status": "no moving metric wall, warp bubble, or superluminal propagation is solved",
+    "curvature_proxy_status": "coordinate-dependent second-derivative norm of h, not an invariant Riemann scalar",
+    "optical_status": "first-order weak-field ray response to the current partial linearized metric; not an end-to-end FTL communication result",
+    "trace_reversed_metric_max_abs": 5.1025625056405876e-30,
+    "harmonic_gauge_divergence_max": 5.628075103648727e-53,
+    "linearized_regime_indicator": 2.5512812540711926e-30,
+    "total_wec_satisfied": true,
+    "total_nec_satisfied": true,
+    "total_dec_satisfied": true,
+    "total_sec_satisfied": true,
+    "minimum_energy_density_j_m3": 7.010283128994321e+20,
+    "minimum_rho_plus_principal_pressure_j_m3": 7.010283128994317e+20,
+    "maximum_absolute_principal_pressure_j_m3": 656926.9013400783
+  },
+  "grid_convergence": [
+    {
+      "grid_n": 24,
+      "B_peak_T": 1.0000530568472654,
+      "magnetic_energy_relative_error": 4.6894730095333575e-08,
+      "lorentz_vs_maxwell_stress_relative_error": 0.0007290759431804204,
+      "elastic_equilibrium_relative_residual": 1.2944475693540083e-15,
+      "combined_spatial_conservation_relative_residual": 1.407246192690067e-15,
+      "max_abs_h": 2.5454671497807e-30,
+      "total_beam_deflection_rad": 4.340634253277144e-30,
+      "em_only_deflection_rad": 6.33885436191251e-39,
+      "support_only_deflection_rad": 4.34063424676587e-30
+    },
+    {
+      "grid_n": 32,
+      "B_peak_T": 0.9999580940347399,
+      "magnetic_energy_relative_error": 1.4148549013300853e-07,
+      "lorentz_vs_maxwell_stress_relative_error": 0.0007753716656066058,
+      "elastic_equilibrium_relative_residual": 8.528285792107541e-16,
+      "combined_spatial_conservation_relative_residual": 1.1370307819365594e-15,
+      "max_abs_h": 2.5526358789435005e-30,
+      "total_beam_deflection_rad": 4.7676639903217265e-30,
+      "em_only_deflection_rad": 6.553982229814424e-39,
+      "support_only_deflection_rad": 4.7676639840868094e-30
+    },
+    {
+      "grid_n": 40,
+      "B_peak_T": 1.0000343712172977,
+      "magnetic_energy_relative_error": 2.4232970367702836e-07,
+      "lorentz_vs_maxwell_stress_relative_error": 0.0007931503240187163,
+      "elastic_equilibrium_relative_residual": 1.4318028597018946e-15,
+      "combined_spatial_conservation_relative_residual": 1.7189554475644157e-15,
+      "max_abs_h": 2.5512812540711926e-30,
+      "total_beam_deflection_rad": 4.9854196869392315e-30,
+      "em_only_deflection_rad": 6.67071447324124e-39,
+      "support_only_deflection_rad": 4.98541968096376e-30
+    },
+    {
+      "grid_n": 48,
+      "B_peak_T": 0.9999709589557547,
+      "magnetic_energy_relative_error": 3.044404795534583e-07,
+      "lorentz_vs_maxwell_stress_relative_error": 0.000819850247383388,
+      "elastic_equilibrium_relative_residual": 2.171442815506044e-15,
+      "combined_spatial_conservation_relative_residual": 2.9791706729772207e-15,
+      "max_abs_h": 2.553456762293467e-30,
+      "total_beam_deflection_rad": 4.974304903678216e-30,
+      "em_only_deflection_rad": 6.66588443458148e-39,
+      "support_only_deflection_rad": 4.974304897116426e-30
+    },
+    {
+      "grid_n": 56,
+      "B_peak_T": 1.0000251028094371,
+      "magnetic_energy_relative_error": 3.4629936943469197e-07,
+      "lorentz_vs_maxwell_stress_relative_error": 0.0008219589798848119,
+      "elastic_equilibrium_relative_residual": 2.8407710013214517e-15,
+      "combined_spatial_conservation_relative_residual": 2.6298731910307825e-15,
+      "max_abs_h": 2.552773479834233e-30,
+      "total_beam_deflection_rad": 5.006098164150922e-30,
+      "em_only_deflection_rad": 6.679316664564448e-39,
+      "support_only_deflection_rad": 5.0060981577776e-30
+    },
+    {
+      "grid_n": 64,
+      "B_peak_T": 0.9999779138494519,
+      "magnetic_energy_relative_error": 3.763268805215161e-07,
+      "lorentz_vs_maxwell_stress_relative_error": 0.0008318294132540285,
+      "elastic_equilibrium_relative_residual": 2.4736347006795105e-15,
+      "combined_spatial_conservation_relative_residual": 2.97894127035151e-15,
+      "max_abs_h": 2.55339919117265e-30,
+      "total_beam_deflection_rad": 5.047773946145965e-30,
+      "em_only_deflection_rad": 6.698469987773461e-39,
+      "support_only_deflection_rad": 5.047773939229218e-30
+    }
+  ],
+  "periodic_box_sweep": [
+    {
+      "grid_n": 40,
+      "box_factor_sigma": 6.0,
+      "B_peak_T": 0.9992384083642513,
+      "magnetic_energy_relative_error": 0.0003620050698775767,
+      "lorentz_vs_maxwell_stress_relative_error": 0.020221154057240658,
+      "total_beam_deflection_rad": 5.512357702058902e-30
+    },
+    {
+      "grid_n": 40,
+      "box_factor_sigma": 8.0,
+      "B_peak_T": 1.0000343712172977,
+      "magnetic_energy_relative_error": 2.4232970367702836e-07,
+      "lorentz_vs_maxwell_stress_relative_error": 0.0007931503240187163,
+      "total_beam_deflection_rad": 4.9854196869392315e-30
+    },
+    {
+      "grid_n": 40,
+      "box_factor_sigma": 10.0,
+      "B_peak_T": 0.999999649183883,
+      "magnetic_energy_relative_error": 6.257800425314796e-12,
+      "lorentz_vs_maxwell_stress_relative_error": 9.150100007125757e-06,
+      "total_beam_deflection_rad": 4.5909471549104985e-30
+    },
+    {
+      "grid_n": 40,
+      "box_factor_sigma": 12.0,
+      "B_peak_T": 0.9973233319690578,
+      "magnetic_energy_relative_error": 1.8556751205618787e-15,
+      "lorentz_vs_maxwell_stress_relative_error": 3.51515130315919e-08,
+      "total_beam_deflection_rad": 4.207516339174752e-30
+    }
+  ],
+  "point_mass_benchmark_convergence": [
+    {
+      "grid_n": 48,
+      "expected_softened_point_mass_deflection_rad": 2.951574033830948e-07,
+      "computed_deflection_rad": 5.801110949542477e-07,
+      "relative_error": 0.965429592160024
+    },
+    {
+      "grid_n": 64,
+      "expected_softened_point_mass_deflection_rad": 2.951574033830948e-07,
+      "computed_deflection_rad": 3.2664341421469793e-07,
+      "relative_error": 0.10667532127166868
+    },
+    {
+      "grid_n": 80,
+      "expected_softened_point_mass_deflection_rad": 2.951574033830948e-07,
+      "computed_deflection_rad": 3.233782621418651e-07,
+      "relative_error": 0.09561291173896636
+    },
+    {
+      "grid_n": 96,
+      "expected_softened_point_mass_deflection_rad": 2.951574033830948e-07,
+      "computed_deflection_rad": 3.084052432286196e-07,
+      "relative_error": 0.044883982897525154
+    },
+    {
+      "grid_n": 120,
+      "expected_softened_point_mass_deflection_rad": 2.951574033830948e-07,
+      "computed_deflection_rad": 3.00164380257532e-07,
+      "relative_error": 0.016963751601847932
+    }
+  ],
+  "impact_parameter_symmetry": {
+    "configuration": {
+      "grid_n": 32,
+      "box_factor_sigma": 10.0,
+      "sigma_m": 0.25
+    },
+    "impact_parameter_samples": {
+      "0.0": {
+        "deflection_rad": 1.0568448023529215e-46,
+        "direction_y": -1.0339304280367072e-46,
+        "direction_z": -2.1888080372709074e-47
+      },
+      "0.1": {
+        "deflection_rad": 4.486259686889823e-30,
+        "direction_y": -4.486259686889823e-30,
+        "direction_z": -3.1725957433676277e-46
+      },
+      "-0.1": {
+        "deflection_rad": 4.486259686889823e-30,
+        "direction_y": 4.486259686889823e-30,
+        "direction_z": -1.3593364440936407e-45
+      },
+      "0.2": {
+        "deflection_rad": 4.221854519277838e-30,
+        "direction_y": -4.221854519277838e-30,
+        "direction_z": 8.267427941013997e-47
+      },
+      "-0.2": {
+        "deflection_rad": 4.221854519277838e-30,
+        "direction_y": 4.221854519277838e-30,
+        "direction_z": 4.895851367353921e-47
+      },
+      "0.5": {
+        "deflection_rad": 4.568849682381684e-30,
+        "direction_y": 4.568849682381684e-30,
+        "direction_z": 1.893506724322584e-45
+      },
+      "-0.5": {
+        "deflection_rad": 4.568849682381683e-30,
+        "direction_y": -4.568849682381683e-30,
+        "direction_z": 1.4661075722055927e-45
+      }
+    },
+    "interpretation": "The sign of the transverse y deflection reverses under b -> -b, while its magnitude is symmetric to numerical precision. The b=0 transverse response is approximately zero by symmetry."
+  },
+  "magnetic_amplitude_sweep": [
+    {
+      "peak_field_T": 0.5,
+      "max_support_strain": 5.626269702273175e-07,
+      "max_support_stress_Pa": 232398.839668486,
+      "max_abs_h": 6.363667878941682e-31,
+      "total_beam_deflection_rad": 1.0851585626179037e-30,
+      "small_strain_screen_pass": true
+    },
+    {
+      "peak_field_T": 1.0,
+      "max_support_strain": 2.25050788090927e-06,
+      "max_support_stress_Pa": 929595.358673944,
+      "max_abs_h": 2.5454671497807e-30,
+      "total_beam_deflection_rad": 4.340634253277144e-30,
+      "small_strain_screen_pass": true
+    },
+    {
+      "peak_field_T": 2.0,
+      "max_support_strain": 9.00203152363708e-06,
+      "max_support_stress_Pa": 3718381.434695776,
+      "max_abs_h": 1.0181868599223238e-29,
+      "total_beam_deflection_rad": 1.7362537012283441e-29,
+      "small_strain_screen_pass": true
+    },
+    {
+      "peak_field_T": 5.0,
+      "max_support_strain": 5.626269702273179e-05,
+      "max_support_stress_Pa": 23239883.966848616,
+      "max_abs_h": 6.36366787432176e-29,
+      "total_beam_deflection_rad": 1.085158563292421e-28,
+      "small_strain_screen_pass": true
+    },
+    {
+      "peak_field_T": 10.0,
+      "max_support_strain": 0.00022505078809092715,
+      "max_support_stress_Pa": 92959535.86739446,
+      "max_abs_h": 2.545467149734011e-28,
+      "total_beam_deflection_rad": 4.34063425316879e-28,
+      "small_strain_screen_pass": true
+    },
+    {
+      "peak_field_T": 100.0,
+      "max_support_strain": 0.0225050788090927,
+      "max_support_stress_Pa": 9295953586.73944,
+      "max_abs_h": 2.5454671497243664e-26,
+      "total_beam_deflection_rad": 4.340634253203875e-26,
+      "small_strain_screen_pass": false
+    }
+  ]
+}
